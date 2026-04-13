@@ -1,0 +1,19 @@
+{
+  "name": "qiankun-standalone",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "dev:main": "pnpm -F main-app dev",
+    "dev:dtcommon": "pnpm -F dtcommon dev",
+    "dev:dtexchange": "pnpm -F dtexchange dev",
+    "dev:xxx": "pnpm -F xxx dev",
+    "dev:yyy": "pnpm -F yyy dev",
+    "build": "pnpm -r build"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

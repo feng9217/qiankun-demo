@@ -1,0 +1,9 @@
+{
+  "name": "@qiankun/app1",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm -r --parallel -F 'app1-*/dtcommon' -F 'app1-*/dtexchange' dev"
+  }
+}
